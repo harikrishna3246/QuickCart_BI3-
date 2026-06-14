@@ -1,0 +1,6 @@
+pandas
+streamlit
+openai
+python-dateutil
+plotly
+flask
